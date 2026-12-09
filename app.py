@@ -8,8 +8,7 @@ from calculator import (
 st.set_page_config(page_title="AI Calculator Pro", page_icon="🧮", layout="wide")
 st.title("🧮 AI Calculator Pro")
 st.caption("Phase 1 • 10 practical calculators • Free starter project")
-st.info("st.info(
-    "**Important Notice**\n\n"
+st.info("Important Notice\n\n"
     "AI Calculator Pro provides calculation tools for general "
     "information and educational purposes only. Results are estimates "
     "and should not be considered professional tax, financial, "
