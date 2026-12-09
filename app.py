@@ -8,7 +8,14 @@ from calculator import (
 st.set_page_config(page_title="AI Calculator Pro", page_icon="🧮", layout="wide")
 st.title("🧮 AI Calculator Pro")
 st.caption("Phase 1 • 10 practical calculators • Free starter project")
-st.info("This is a calculation toolkit, not professional tax, investment, lending or legal advice. Verify inputs and applicable rules before relying on results.")
+st.info("st.info(
+    "**Important Notice**\n\n"
+    "AI Calculator Pro provides calculation tools for general "
+    "information and educational purposes only. Results are estimates "
+    "and should not be considered professional tax, financial, "
+    "investment, lending or legal advice. Please verify all calculations, "
+    "applicable rates and current government regulations before making "
+    "business or financial decisions.")
 
 currency = "₹"
 def money(label, value):
