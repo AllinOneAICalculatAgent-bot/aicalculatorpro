@@ -16,6 +16,25 @@ st.info("Important Notice\n\n"
     "applicable rates and current government regulations before making "
     "business or financial decisions.")
 
+# Google Analytics tracking
+import streamlit.components.v1 as components
+
+GA_MEASUREMENT_ID = "G-GYD03WVEZJ"
+
+components.html(
+    f"""
+    <script async src="https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){{dataLayer.push(arguments);}}
+        gtag('js', new Date());
+        gtag('config', '{GA_MEASUREMENT_ID}');
+    </script>
+    """,
+    height=0,
+)
+
+
 currency = "₹"
 def money(label, value):
     st.metric(label, f"{currency}{value:,.2f}")
